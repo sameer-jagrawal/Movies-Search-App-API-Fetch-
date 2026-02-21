@@ -6,9 +6,7 @@ let IMGPATH =
     "https://image.tmdb.org/t/p/w1280";
 
 let SEARCHAPI =
-    ~;
-
-
+    "https://api.themoviedb.org/3/search/movie?api_key=04c35731a5ee918f014970082a0088b1&query=";
 
 let searchIcon = document.querySelector(".container #icon")
 
